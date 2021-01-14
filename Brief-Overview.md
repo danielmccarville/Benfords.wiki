@@ -4,8 +4,8 @@ In P1 the basic functions for extracting digits and frequencies will be created,
 Milestones:
 * ~~Function for calculating expected probabilities based on Benford's Law.~~
 * ~~Exact function for calculating the first-significant digit~~
-* Function for getting the nth-significant digit from data.
-* Readme file created.
+* ~~Function for getting the nth-significant digit from data.~~
+* ~~Readme file created.~~
 
 ### Phase 2: Descriptives
 In P2 I will prioritize descriptive statistics. This will include calculating the digit frequencies in the given data and comparing it to Benford's Law. However, there will be no statistical hypothesis testing at this stage. I'll also make this available as a package in PyPI and accessible through pip.
