@@ -11,7 +11,7 @@ Milestones:
 In P2 I will prioritize descriptive statistics. This will include calculating the digit frequencies in the given data and comparing it to Benford's Law. However, there will be no statistical hypothesis testing at this stage. I'll also make this available as a package in PyPI and accessible through pip.
 
 Milestones:
-* Function for performing a comparison to Benford's Law. Should return a table which compares empirical and expected frequencies. Remember you have FSD, NSD, and cases with multiple digits.
+* ~~~Function for performing a comparison to Benford's Law. Should return a table which compares empirical and expected frequencies. Remember you have FSD, NSD, and cases with multiple digits.~~~
 * Function expanded to return visual comparisons (figures).
 * Function can perform comparisons for subsets of data.
 * Package is available on PyPI and through pip
