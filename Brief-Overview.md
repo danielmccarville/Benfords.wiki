@@ -13,7 +13,7 @@ In P2 I will prioritize descriptive statistics. This will include calculating th
 Milestones:
 * ~~Function for performing a comparison to Benford's Law. Should return a table which compares empirical and expected frequencies. Remember you have FSD, NSD, and cases with multiple digits.~~
 * ~~Function expanded to return visual comparisons (figures).~~
-* Function can perform comparisons for subsets of data.
+* ~~Function can perform comparisons for subsets of data.~~
 * Package is available on PyPI and through pip
 
 ### Phase 3: Inferential
